@@ -1,0 +1,78 @@
+.footer{
+ width:100%;
+ background:#0e1a2a;
+ color:white;
+ margin-top:60px;
+}
+/* hlavní obsah */
+.footer-container{
+ max-width:1200px;
+ margin:auto;
+ padding:25px 20px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:20px;
+}
+/* logo */
+.footer-brand{
+ display:flex;
+ align-items:center;
+ gap:10px;
+}
+.footer-brand img{
+ height:40px;
+ width:auto;
+}
+.footer-brand h3{
+ margin:0;
+ font-size:16px;
+}
+.footer-brand p{
+ margin:0;
+ font-size:12px;
+ opacity:.7;
+}
+/* odkazy */
+.footer-links{
+ display:flex;
+ gap:15px;
+ flex-wrap:wrap;
+}
+.footer-links a{
+ color:white;
+ text-decoration:none;
+ font-weight:600;
+}
+.footer-links a:hover{
+ text-decoration:underline;
+}
+/* kontakt */
+.footer-contact{
+ font-size:13px;
+ opacity:.85;
+}
+.footer-contact p{
+ margin:4px 0;
+}
+/* spodní část */
+.footer-bottom{
+ border-top:1px solid rgba(255,255,255,.2);
+ max-width:1200px;
+ margin:0 auto;
+ padding:12px 20px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ font-size:13px;
+ opacity:.8;
+}
+.footer-bottom a{
+ color:white;
+ text-decoration:none;
+ font-weight:700;
+}
+.footer-bottom a:hover{
+ text-decoration:underline;
+}
